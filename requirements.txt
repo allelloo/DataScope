@@ -1,0 +1,13 @@
+# DataScope dependencies — target: 64-bit CPython 3.15
+# Use current wheels compatible with Python 3.15; avoid old pins that force
+# unsupported source builds on newer Python interpreters.
+pandas>=3.1.2,<4
+numpy>=2.5.5,<3
+plotly>=6.5,<7
+scikit-learn>=1.8,<2
+openpyxl>=3.1.5,<4
+reportlab>=4.4.9,<5
+streamlit>=1.69,<2
+xlrd>=2.0.2,<3
+kaleido>=1,<2
+pytest>=8,<10
